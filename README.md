@@ -1,2 +1,2 @@
 # CSI5130
-This jupyter notebook is is fully self-contained and can run from beginning to end. In this repo is also the PDF report and a link to my presentation.
+This jupyter notebook is is fully self-contained and can run from beginning to end. In this repo is also the PDF report. [A link to my presentation is here](https://oakland0-my.sharepoint.com/:v:/g/personal/bpoke_oakland_edu/IQBfYZd78kQBSpJRtpKmRSqAAdLLamGx-xbQo6NE5z-Dork?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tadJV9).
